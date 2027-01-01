@@ -7,7 +7,7 @@ envsubst '$ADMIN_PASSWD_HASH' < user-data.yaml > "$tmpfile"
 
 # set fixed ip for vm
 sudo virsh net-update default add ip-dhcp-host \
-  "<host mac='52:54:00:aa:bb:01' name='azadmin' ip='192.168.122.55'/>" \
+  "<host mac='52:54:00:aa:bb:01' name='azure' ip='192.168.122.55'/>" \
   --live --config
 
 # create vm
